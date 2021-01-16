@@ -15,3 +15,5 @@ Automatic Stamping Machine
 
 ![stamping machine](https://ae01.alicdn.com/kf/H34eb413b99d4425dbc0f4ac9acea69cdi.jpg)
 
+![stamp](https://github.com/01fe20bar018/dummyrepo/blob/main/manual-hot-stamping-machine-500x500.jpg?raw=true)
+
