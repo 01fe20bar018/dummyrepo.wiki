@@ -1,1 +1,7 @@
-Welcome to the dummyrepo wiki!
+# Automatic Stamping Machine
+
+## Automatic Stamping Machine
+
+### Automatic Stamping Machine
+
+Automatic Stamping Machine
